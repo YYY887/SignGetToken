@@ -1,0 +1,14 @@
+/.env
+/checkin-diagnostics
+/checkin-diagnostics.exe
+/CheckinCapture.exe
+/SignGetToken.exe
+/.workbuddy/
+/.codex/
+/.capture/
+**/node_modules/
+**/frontend/dist/
+**/frontend/wailsjs/
+**/frontend/package.json.md5
+/cmd/checkin-desktop/build/bin/
+/cmd/checkin-desktop/*.syso
